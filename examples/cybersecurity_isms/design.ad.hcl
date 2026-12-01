@@ -484,6 +484,7 @@ influence {
   from = [dp.risk_process]
   to = fr.govern
   effect = "none"
+  origin = "inferred"
   because = "The risk process reports risks to top management. It does not change the policy, the roles, or the resources."
   holds_if = [assumption.findings_start_new_cycle]
 }
@@ -492,6 +493,7 @@ influence {
   from = [dp.control_set]
   to = fr.govern
   effect = "none"
+  origin = "inferred"
   because = "The controls carry out the policy. They do not set the policy or assign roles."
 }
 
@@ -499,6 +501,7 @@ influence {
   from = [dp.incident_management]
   to = fr.govern
   effect = "none"
+  origin = "inferred"
   because = "Incident handling uses the assigned roles. It does not change them."
   holds_if = [assumption.findings_start_new_cycle]
 }
@@ -507,6 +510,7 @@ influence {
   from = [dp.continuity_management]
   to = fr.govern
   effect = "none"
+  origin = "inferred"
   because = "The continuity plans do not change the policy, the roles, or the resources."
 }
 
@@ -514,6 +518,7 @@ influence {
   from = [dp.evaluation_program]
   to = fr.govern
   effect = "none"
+  origin = "inferred"
   because = "The audit and review program does not change who is accountable or what the policy says. Its findings can lead top management to a new decision about DP1."
   holds_if = [assumption.findings_start_new_cycle]
 }
@@ -522,6 +527,7 @@ influence {
   from = [dp.control_set]
   to = fr.manage_risk
   effect = "none"
+  origin = "inferred"
   because = "FR2 judges the treatment decision against the risk criteria. FR6 measures how well the controls work, and that result enters the next planned risk assessment."
   holds_if = [assumption.findings_start_new_cycle]
 }
@@ -530,6 +536,7 @@ influence {
   from = [dp.incident_management]
   to = fr.manage_risk
   effect = "none"
+  origin = "inferred"
   because = "Incident handling does not change the risk criteria or the treatment rules. Incident records reach the risk process only as input to its next planned run."
   holds_if = [assumption.findings_start_new_cycle]
 }
@@ -538,6 +545,7 @@ influence {
   from = [dp.continuity_management]
   to = fr.manage_risk
   effect = "none"
+  origin = "inferred"
   because = "The continuity plans do not change how risks are rated or which treatment a risk gets."
 }
 
@@ -545,6 +553,7 @@ influence {
   from = [dp.evaluation_program]
   to = fr.manage_risk
   effect = "none"
+  origin = "inferred"
   because = "The audit program checks the risk process. It does not change the risk criteria or the treatment rules."
   holds_if = [assumption.findings_start_new_cycle]
 }
@@ -553,6 +562,7 @@ influence {
   from = [dp.incident_management]
   to = fr.protect
   effect = "none"
+  origin = "inferred"
   because = "Containment actions, such as the lock of an account, use the existing access controls. They do not change the control rules or whether the controls operate as planned."
   holds_if = [assumption.findings_start_new_cycle]
 }
@@ -561,6 +571,7 @@ influence {
   from = [dp.continuity_management]
   to = fr.protect
   effect = "none"
+  origin = "inferred"
   because = "Backup copies live only on storage that the controls already cover, so a change to the backup plan does not open a new access path."
   holds_if = [assumption.backups_on_controlled_storage]
 }
@@ -569,6 +580,7 @@ influence {
   from = [dp.evaluation_program]
   to = fr.protect
   effect = "none"
+  origin = "inferred"
   because = "Audits and reviews observe the controls. They do not change the rules that the controls enforce."
   holds_if = [assumption.findings_start_new_cycle]
 }
@@ -577,6 +589,7 @@ influence {
   from = [dp.continuity_management]
   to = fr.detect_respond
   effect = "none"
+  origin = "inferred"
   because = "The continuity plans do not change how events are detected or how incidents are contained and reported."
 }
 
@@ -584,6 +597,7 @@ influence {
   from = [dp.evaluation_program]
   to = fr.detect_respond
   effect = "none"
+  origin = "inferred"
   because = "The audit program does not change the monitoring rules or the response procedure."
   holds_if = [assumption.findings_start_new_cycle]
 }
@@ -592,6 +606,7 @@ influence {
   from = [dp.evaluation_program]
   to = fr.recover
   effect = "none"
+  origin = "inferred"
   because = "The audit program does not change the backups, the redundancy, or the continuity plans."
   holds_if = [assumption.findings_start_new_cycle]
 }
